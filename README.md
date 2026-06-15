@@ -1,6 +1,6 @@
 # MauiAppHotel
 
-Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Desenvolvimento Mobile da FATEC Jahu. Simula o sistema de reserva de um hotel, permitindo calcular o valor de uma hospedagem com base no tipo de suíte, quantidade de hóspedes e período de estadia, além de contar com cadastro/login de usuários.
+Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Programação para Dispositivos Móveis II da FATEC Jahu. Simula o sistema de reserva de um hotel, permitindo calcular o valor de uma hospedagem com base no tipo de suíte, quantidade de hóspedes e período de estadia, além de contar com cadastro/login de usuários.
 
 ## Funcionamento do App
 
